@@ -2,4 +2,4 @@
 # 上游：aethersailor/subconverter-extended，跟踪 tag：latest
 # 唯一来源文件：Makefile 与 CI 均从此处读取，经 --build-arg BASE_IMAGE 注入 Dockerfile
 # .github/workflows/upstream-watch.yml 每日比对 latest digest，漂移则更新本行并开 PR
-aethersailor/subconverter-extended@sha256:756f358994ad622876726be6a707bb09fbd9f8f37db227c442e86a13fe6baa25
+aethersailor/subconverter-extended@sha256:6488513033c3a2d0ce3e5b665a81049a2fbbbe262cf4bfd968afa26fcaed0075
