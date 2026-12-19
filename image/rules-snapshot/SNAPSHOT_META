@@ -1,6 +1,6 @@
 {
-  "pulledAt": "2026-12-18T22:16:27Z",
-  "upstream": {"repo": "ACL4SSR/ACL4SSR", "branch": "master", "commit": "01a41f92463f6386676138b85c161e7998c0c495"},
+  "pulledAt": "2026-12-19T21:33:54Z",
+  "upstream": {"repo": "ACL4SSR/ACL4SSR", "branch": "master", "commit": "5ff7653a9d5e55a5fce775387d4b647812b69e2d"},
   "files": {
     "ACL4SSR_Online.ini": "26f7445cb4e91f9c21b92de5029aca9126e4facca49858763bda4cf2dadb0afb",
     "ACL4SSR_Online_Full_AdblockPlus.ini": "cf2ea8013f9bedf62c9ca4503e39b485e11aa3738e2a536c92c72f8b60d71992",
